@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.croxyproxy.com	TRUE	/	FALSE	1999999999	__cpl	zh
+www.croxyproxy.com	TRUE	/	FALSE	1999999999	fp_ts	1777839440
+www.croxyproxy.com	TRUE	/	FALSE	1999999999	fp_sig	N__6h-3tZefVHjqmH1Ow_g
+
